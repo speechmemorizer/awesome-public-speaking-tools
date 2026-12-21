@@ -28,6 +28,7 @@ A curated list of practical public speaking tools, speech memorization apps, WPM
 - [Speech in Minutes](https://www.speechinminutes.com/) - Lightweight word-to-minute converter with adjustable speaking speed presets.
 - [Cuckoo.team](https://cuckoo.team/) - Shareable web timer useful for timing group rehearsals and lightning talks.
 - [StageTimer](https://stagetimer.io/) - Browser-controlled countdown clock built for live stages, conference rooms, and remote speaker cues.
+- [Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/) - Displays a live countdown beside slide text so speakers can time audience exercises without switching tabs.
 
 ## Browser & Desktop Teleprompters
 
